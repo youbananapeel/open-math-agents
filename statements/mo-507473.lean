@@ -24,6 +24,7 @@ Known partial results (from MO comments):
 - Different tuple sizes give distinct rational homotopy ranks
 -/
 
+-- Trigger retry
 namespace OMA.S_mo_507473
 
 /-- The unit ball of self-adjoint complex n×n matrices w.r.t. the spectral norm. -/
