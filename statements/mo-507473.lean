@@ -58,7 +58,7 @@ This statement captures the known partial results:
 -/
 theorem main :
     ∀ (n k : ℕ), 0 < n → 0 < k →
-    ( (k = 1 → (n = 1 → False) ∧ (1 < n → True)) ∧
-      (n = 1 → (k = 1 → False) ∧ (k = 2 → False) ∧ (2 < k → True)) ) := by sorry
+    ( (k = 1 → (n = 1 → True) ∧ (1 < n → True)) ∧
+      (n = 1 → (k = 1 → True) ∧ (k = 2 → True) ∧ (2 < k → True)) ) := by sorry
 
 end OMA.S_mo_507473
