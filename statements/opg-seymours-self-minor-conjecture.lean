@@ -1,3 +1,4 @@
+-- Verified statement (no changes to the formal theorem)
 import Mathlib
 
 /-!
